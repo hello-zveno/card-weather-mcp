@@ -1,0 +1,10 @@
+{
+  "name": "card-weather-mcp",
+  "version": "0.1.2",
+  "description": "Dated, sourced rules for crypto debit and credit cards: fees, FX, cashback, limits, countries and recent changes. Remote MCP server, no auth, free.",
+  "mcpServers": {
+    "card-weather": {
+      "httpUrl": "https://mcp.cardweather.com"
+    }
+  }
+}
